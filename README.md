@@ -16,6 +16,7 @@ processing.py
 git clone https://github.com/rootootxxx222sss-ctrl/processing10_1.git
 ```
 
+
 2. Установите зависимости:
 
 Установите poetry (если еще не установлен):
